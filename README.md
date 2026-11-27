@@ -1,16 +1,31 @@
 # Frontend to Full Stack Journey
 
-Goal:
-- Frontend job in 2 months (₹10k+/month minimum)
-- Full Stack + AI-ready developer in 6 months
+My learning record, from React on the front end to Python APIs on the back end.
 
-Rules:
-- Build daily
-- No stack hopping
-- Sleep before 11 PM
-- No tutorial binge
-- Push code daily
+Each folder is one stage. Finished projects get their own repository.
 
-Failure = I stop lying to myself.
+## What is here
 
-docs: record FastAPI learning progress
+| Folder | What it is | Stack |
+|---|---|---|
+| [`frontend-core`](frontend-core) | React practice: a product list with card and skeleton-loading components | React, Vite |
+| [`fastapi-task-api`](fastapi-task-api) | A task API with input validation and 8 automated tests | Python, FastAPI, Pydantic, pytest |
+| [`LEARNING_LOG.md`](LEARNING_LOG.md) | Notes on what I learned while building the API | |
+
+## Run the task API
+
+From the `fastapi-task-api` folder:
+
+```powershell
+py -m pip install -r requirements.txt
+py -m pytest -q
+py -m uvicorn main:app --reload
+```
+
+Then open http://127.0.0.1:8000/docs
+
+## My other projects
+
+- **Infinite Feed** (live): https://infinite-feed-8j9o.vercel.app
+- **WatchList:** https://github.com/NAZEEER/watchlist
+- **Job Tracker** (building now): React, FastAPI and a SQL database
